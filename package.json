@@ -1,0 +1,14 @@
+{
+  "name": "gestor-inventario",
+  "version": "1.0.0",
+  "description": "Gestor de inventario en consola (Módulo II JavaScript)",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
